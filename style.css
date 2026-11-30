@@ -1,0 +1,94 @@
+/* ===== Branding tokens (from V2 Hi-Fi mockups; adjust to your UI kit) ===== */
+:root{
+  --sky:#8bdcff;            /* navbar */
+  --ink:#2b4a5c;            /* headings, nav-on-light */
+  --text:#3f5766;           /* body */
+  --lavender:#b9b3fb;
+  --field-border:#6c6bd8;
+  --font-heading:"Bricolage Grotesque",sans-serif;
+  --font-body:"Inter",sans-serif;
+}
+/* ===== Bootstrap overrides ===== */
+body{font-family:var(--font-body);color:var(--text);background:#fff;line-height:1.6}
+h1,h2,h3,.navbar-brand,.btn,.form-label{font-family:var(--font-heading)}
+a{color:var(--ink)}
+.btn-outline-dark{--bs-btn-color:var(--ink);--bs-btn-border-color:var(--ink);--bs-btn-hover-bg:var(--ink);--bs-btn-hover-border-color:var(--ink);--bs-btn-active-bg:var(--ink);background:#fff;font-weight:500}
+.form-control{border:1.5px solid var(--field-border);border-radius:6px;font-size:.9rem}
+.form-control:focus{border-color:var(--field-border);box-shadow:0 0 0 .2rem rgba(108,107,216,.25)}
+.form-label{color:var(--ink);font-weight:700;font-size:1.15rem}
+
+/* ===== Gradient background blobs ===== */
+.blobs{background:
+  radial-gradient(ellipse 40% 12% at 8% 10%,rgba(139,220,255,.8),transparent 70%),
+  radial-gradient(ellipse 30% 10% at 92% 5%,rgba(185,179,251,.9),transparent 70%),
+  radial-gradient(ellipse 45% 12% at 70% 88%,rgba(185,179,251,.8),transparent 70%),
+  radial-gradient(ellipse 50% 14% at 20% 95%,rgba(139,220,255,.8),transparent 70%),#fff}
+
+/* ===== Nav + footer ===== */
+.site-nav{background:var(--sky);padding:.6rem 0}
+.site-nav .navbar-brand,.site-nav .nav-link{color:#fff;font-weight:700;font-size:1.25rem}
+.site-nav .nav-link{font-size:1rem;font-weight:500;margin-left:1rem}
+.site-nav .navbar-toggler{border:0;filter:invert(1) brightness(2)}
+.site-footer{padding:2rem 0 1.5rem}
+.site-footer a{color:var(--ink);font-family:var(--font-heading);font-weight:700;text-decoration:none}
+.site-footer .brand{font-size:1.5rem}
+.site-footer .list-inline-item a{font-size:1rem;font-weight:500;margin-left:.75rem}
+
+/* ===== Hero ===== */
+.hero{padding:7rem 0 8rem}
+.aloha{font-size:clamp(4rem,12vw,8.5rem);font-weight:800;color:#fff;letter-spacing:-.02em;
+  -webkit-text-stroke:3px rgba(139,220,255,.9);text-shadow:0 6px 24px rgba(108,150,255,.45);margin-bottom:2rem}
+.aloha .star{display:inline-flex;align-items:center;justify-content:center;width:.78em;height:.78em;border-radius:50%;
+  background:rgba(139,220,255,.8);color:#fff;font-size:.5em;vertical-align:.1em;-webkit-text-stroke:0}
+.hero-sub{font-family:var(--font-heading);font-weight:500;font-size:1.15rem;color:var(--ink);margin-bottom:1.5rem}
+.btn-site{padding:.6rem 1.4rem}
+.hero-small{padding:4rem 0 3rem}
+.page-title{font-size:clamp(2.6rem,6vw,3.5rem);font-weight:800;color:var(--ink)}
+.hero-sub-left{color:var(--ink);font-family:var(--font-heading);margin-bottom:1rem}
+.btn-pill{border-radius:8px;padding:.3rem 1rem;font-size:.9rem;margin-right:.5rem}
+
+/* ===== Sections ===== */
+.section{padding:3rem 0}
+.section-title{font-size:clamp(2.4rem,6vw,4rem);font-weight:800;color:var(--ink);letter-spacing:-.02em;margin-bottom:1.5rem}
+.sub-title{font-size:1.5rem;font-weight:700;color:var(--ink);margin:2rem 0 1rem}
+.lead-text{max-width:70ch}
+
+/* Project cards (homepage) */
+.project-card{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #e1e6ee;border-radius:10px;overflow:hidden;text-decoration:none;color:var(--text)}
+.project-card.reverse{flex-direction:column-reverse}
+.project-card .card-body{padding:1.25rem 1.25rem 1rem}
+.project-card h3{font-size:1.25rem;font-weight:700;color:var(--ink)}
+.project-card p{font-size:.9rem;margin:.5rem 0 0}
+
+/* About + detail */
+.headshot{border-radius:4px;width:100%}
+.about-text p{font-size:.95rem;margin-bottom:1rem}
+.meta{font-size:.8rem;margin-bottom:2rem;border-top:1px solid #cfd6e2;padding-top:.5rem}
+.meta dt{font-weight:700;color:var(--ink)}
+.meta dd{margin-bottom:0}
+.art{width:100%;height:auto;display:block}
+
+/* Project card covers: blue backdrop + window on mobile, full-bleed crop on desktop */
+.cover{background:var(--sky);padding:2rem 2rem 0}
+.window{background:#fff;border-radius:8px 8px 0 0;overflow:hidden}
+.window-bar{display:flex;gap:6px;padding:8px 10px;background:#fff}
+.window-bar span{width:9px;height:9px;border-radius:50%;background:#ff5f57}
+.window-bar span:nth-child(2){background:#febc2e}
+.window-bar span:nth-child(3){background:#28c840}
+.cover img{width:100%;height:260px;object-fit:cover;object-position:top;display:block}
+@media (min-width:768px){
+  .cover{background:none;padding:0}
+  .window{border-radius:0}
+  .cover img{height:auto;aspect-ratio:1/.92}
+}
+
+/* ===== Mobile tweaks ===== */
+@media (max-width:767.98px){
+  .hero{padding:5rem 0 4rem;text-align:left!important}
+  .aloha{-webkit-text-stroke:2px rgba(139,220,255,.9)}
+  .hero-sub{font-size:1.25rem}
+  .section{padding:2.5rem 0}
+  .project-card .card-body{padding:.75rem 0;background:transparent}
+  .project-card{background:transparent;border:0;border-radius:0}
+  .site-footer .brand{font-size:1.3rem}
+}
